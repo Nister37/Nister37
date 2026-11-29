@@ -100,8 +100,6 @@ I use **LeetCode** to keep improving algorithmic thinking, problem decomposition
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-pawelqbc-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/pawelqbc/)
-
 [![LeetCode Stats](https://leetcode-stats-six.vercel.app/pawelqbc?theme=dark)](https://leetcode.com/u/pawelqbc/)
 
 </div>
